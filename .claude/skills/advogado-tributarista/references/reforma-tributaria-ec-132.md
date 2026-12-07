@@ -25,7 +25,7 @@ A EC 132/2023 substitui cinco tributos sobre consumo por um modelo dual de IVA:
 
 | Período | O que ocorre |
 |---|---|
-| **2026** | Ano-teste: CBS a **0,9%** e IBS a **0,1%**, compensáveis com PIS/COFINS (ou, na impossibilidade, com outros tributos federais). Objetivo é calibrar alíquotas e testar sistemas **[confirmar]** |
+| **2026** | Ano-teste: CBS a **0,9%** e IBS a **0,1%**, compensáveis com PIS/COFINS (ou, na impossibilidade, com outros tributos federais). Objetivo é calibrar alíquotas e testar sistemas. **Ano em curso** — confirmar na regulamentação vigente se há dispensa de recolhimento para quem cumpre as obrigações acessórias **[confirmar]** |
 | **2027** | **CBS plena**; **extinção de PIS e COFINS**; **IPI zerado** (salvo Zona Franca de Manaus); início do **Imposto Seletivo** |
 | **2029 a 2032** | Redução progressiva de **ICMS e ISS** e elevação correspondente do **IBS** (transição por frações anuais) |
 | **2033** | **Extinção definitiva** de ICMS e ISS; sistema novo em regime pleno |

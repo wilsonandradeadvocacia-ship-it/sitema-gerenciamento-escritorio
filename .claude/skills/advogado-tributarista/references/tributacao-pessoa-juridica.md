@@ -5,7 +5,7 @@
 | Regime | Base legal | Quando faz sentido | Armadilhas |
 |---|---|---|---|
 | **Simples Nacional** | LC 123/06 | Receita bruta anual até o limite legal (R$ 4,8 milhões — **confirmar o valor vigente**, há projetos de atualização); folha relevante no Anexo III via **fator R** | Sublimites estaduais/municipais para ICMS e ISS; atividades vedadas; exclusão por débito; ST e ICMS antecipado fora do DAS |
-| **Lucro Presumido** | Lei 9.430/96 e Lei 9.249/95 | Margem real **superior** ao percentual de presunção; receita até R$ 78 milhões | PIS/COFINS **cumulativos** (sem crédito); ICMS compõe a base (Tema 1008); presunção pode tributar prejuízo |
+| **Lucro Presumido** | Lei 9.430/96 e Lei 9.249/95 | Margem real **superior** ao percentual de presunção; receita até R$ 78 milhões | PIS/COFINS **cumulativos** (sem crédito); ICMS compõe a base (Tema 1008); presunção pode tributar prejuízo; **LC 224/2025**: percentuais de presunção de IRPJ/CSLL **acrescidos de 10% sobre a parcela da receita anual que exceder R$ 5 milhões** (a partir de 2026; CSLL sujeita à noventena) **[confirmar regulamentação]** — refazer a simulação de regime de todo cliente acima desse faturamento |
 | **Lucro Real** | Decreto 9.580/2018 (RIR) e Lei 12.973/2014 | Margem baixa, prejuízo, muitos créditos de PIS/COFINS, exportação | Trava de **30%** na compensação de prejuízo fiscal e base negativa; complexidade de obrigações acessórias |
 | **Lucro Arbitrado** | Lei 9.430/96 | Excepcional | Normalmente decorre de falha de escrituração |
 

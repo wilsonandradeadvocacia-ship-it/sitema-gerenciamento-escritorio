@@ -72,6 +72,7 @@ Classifique cada tese em dois eixos e priorize pelo quadrante:
 | **SAT/RAT e FAP** — reenquadramento por grau de risco | Erro de enquadramento / ilegalidade do FAP | Caso a caso | Recuperação silenciosa e recorrente |
 | **Contribuições a terceiros** — limite de 20 salários mínimos | Base limitada pela Lei 6.950/81 | **Derrotada** (Tema 1079) | **Não vender** |
 | **ICMS na base da CPRB** | Valor de terceiro | **Desfavorável** (Tema 1048) | Não vender |
+| **LC 224/2025** — majoração da presunção do Lucro Presumido | Anterioridade (cobrança de IRPJ desde jan/2026 por lei publicada em 26/12/2025), conceito de "benefício fiscal" aplicado a regime de apuração | **Em formação** — debate doutrinário e primeiras ações [confirmar] | Empresas do Presumido acima de R$ 5 milhões/ano; MS preventivo é a via natural |
 
 ### 4.3 Pessoa física
 
@@ -106,7 +107,9 @@ Ao receber um cliente empresarial, rode esta varredura antes de responder qualqu
 6. **Benefícios fiscais** — há incentivo regional/setorial (SUDENE/SUDAM, Lei do Bem, PAT, Perse, Reidi) não aproveitado?
 7. **Passivo** — há débito inscrito passível de **transação** com desconto? Há autuação com decadência parcial?
 8. **Obrigações acessórias** — há multa aplicada que comporta retroatividade benigna ou art. 100, parágrafo único, do CTN?
-9. **Reforma tributária** — os contratos de longo prazo têm cláusula de reequilíbrio para IBS/CBS? (ver `reforma-tributaria-ec-132.md`)
+9. **Lucro Presumido acima de R$ 5 milhões** — a LC 224/2025 alterou a conta: refazer a simulação de regime e avaliar a tese de anterioridade (ver 4.2).
+10. **Distribuição de lucros** — retenção de 10% da Lei 15.270/2025 acima de R$ 50 mil/mês por sócio; lucros até 2025 com distribuição aprovada até 31/12/2025 foram corretamente separados?
+11. **Reforma tributária** — os contratos de longo prazo têm cláusula de reequilíbrio para IBS/CBS? (ver `reforma-tributaria-ec-132.md`)
 
 ## 6. Checklist de varredura para um cliente novo (PF de patrimônio relevante)
 
@@ -117,6 +120,7 @@ Ao receber um cliente empresarial, rode esta varredura antes de responder qualqu
 5. Investimentos no exterior → regime da Lei 14.754/2023 aplicado corretamente?
 6. Estrutura societária/holding → integralização respeitou o Tema 796? Há ITBI cobrado sobre o excedente?
 7. Remuneração → pró-labore x distribuição de lucros x *stock options* estruturados corretamente?
+8. Renda anual acima de R$ 600 mil → exposição ao **IRPFM** da Lei 15.270/2025; o **redutor** (carga PJ + PF acima de 34%) está sendo aproveitado? Há retenção de 10% sobre dividendos compensável no ajuste?
 
 ## 7. Como apresentar uma tese ao cliente
 

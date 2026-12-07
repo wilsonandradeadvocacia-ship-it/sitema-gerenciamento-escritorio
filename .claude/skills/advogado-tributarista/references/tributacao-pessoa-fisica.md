@@ -4,7 +4,13 @@
 
 - **Regime**: tabela progressiva mensal e ajuste anual; modelo completo x simplificado; **carnê-leão** para rendimento de PF sem retenção; exterior.
 - **Deduções** (modelo completo): dependentes, instrução (com teto), despesas médicas (sem teto — campo clássico de malha fina; exigir comprovação robusta), previdência oficial e privada (PGBL até 12% da renda tributável), pensão alimentícia **judicial** (atenção: o STF, na ADI 5.422, afastou a incidência de IR sobre pensão alimentícia recebida — **confirmar alcance**), livro-caixa para autônomos.
-- **Isenções do art. 6º da Lei 7.713/88**: **moléstia grave** (rol taxativo — Tema 1037; sem exigência de contemporaneidade de sintomas — Súmula 627; aposentadoria/pensão — Súmula 386), indenizações, FGTS, seguro-desemprego, bolsas, lucros e dividendos distribuídos (regime atual — **verificar alterações legislativas recentes sobre tributação de dividendos e sobre a tributação mínima de altas rendas, matéria em intensa mudança**).
+- **Isenções do art. 6º da Lei 7.713/88**: **moléstia grave** (rol taxativo — Tema 1037; sem exigência de contemporaneidade de sintomas — Súmula 627; aposentadoria/pensão — Súmula 386), indenizações, FGTS, seguro-desemprego, bolsas, lucros e dividendos distribuídos (isenção histórica do art. 10 da Lei 9.249/95, **agora mitigada pela Lei 15.270/2025** — ver item seguinte).
+- **Lei 15.270/2025 (vigência a partir de 2026)** — **[confirmar detalhes na lei e na regulamentação da RFB antes de usar em peça]**:
+  - **isenção mensal** até R$ 5.000 (com redução decrescente até R$ 7.350); desconto simplificado anual ampliado;
+  - **retenção de 10%** sobre dividendos pagos pela **mesma PJ à mesma PF residente acima de R$ 50 mil no mês**, como antecipação do ajuste anual;
+  - **IRPF mínimo (IRPFM)** para renda anual acima de R$ 600 mil, alíquota progressiva de 0% a 10% até R$ 1,2 milhão e 10% acima disso, com dedução do IR já pago e **redutor** quando a carga somada PJ + PF ultrapassar 34% (40% e 45% para financeiras e bancos);
+  - **10% na fonte sobre dividendos remetidos ao exterior**;
+  - **transição**: lucros apurados até 2025 com distribuição **aprovada até 31/12/2025** ficam fora da retenção — conferir ata/deliberação e cronograma de pagamento de cada cliente.
 - **Juros de mora** em verba remuneratória paga com atraso: não incide IRPF (Tema 808).
 - **RRA — rendimentos recebidos acumuladamente**: regime de **competência** (alíquota do período a que se referem), não de caixa — recuperação frequente em precatórios, revisões previdenciárias e acordos trabalhistas.
 - **Ganho de capital**: alíquotas progressivas de 15% a 22,5%; **isenções e reduções** muito subaproveitadas — venda de único imóvel de até R$ 440 mil (Lei 9.250/95, art. 23); reinvestimento em imóvel residencial em 180 dias (art. 39 da Lei 11.196/05); fatores de redução para imóveis adquiridos até 1988 e após 1996; isenção de R$ 35 mil/mês em alienação de ações fora de day trade e de bens de pequeno valor; **permuta sem torna** (não há acréscimo patrimonial — **confirmar jurisprudência**).
@@ -38,7 +44,7 @@ Base de cálculo (planta genérica de valores — exige **lei** para majoração
 1. **ITBI na integralização** — Tema 796 (excedente tributável);
 2. **Ganho de capital** na integralização: se o imóvel for integralizado por **valor de mercado**, apura-se ganho de capital na PF (art. 23 da Lei 9.249/95 permite a transferência pelo **valor constante da declaração**, o que evita o ganho — mas gera ITBI/base menor e tributação futura maior);
 3. **Tributação da receita de aluguel na PJ** (lucro presumido: presunção de 32% para serviços, mas **locação de imóvel próprio** tem regra específica — confirmar o percentual aplicável ao caso) x **na PF** (tabela progressiva até 27,5%) — a comparação é o coração da decisão;
-4. **Distribuição de lucros** e o regime vigente de tributação de dividendos (**matéria em mudança legislativa — confirmar**);
+4. **Distribuição de lucros** sob a **Lei 15.270/2025**: retenção de 10% acima de R$ 50 mil/mês por PJ pagadora, cômputo no IRPFM e uso do redutor — simular a carga conjunta PJ + PF antes de recomendar a holding;
 5. **Doação de quotas com reserva de usufruto** e cláusulas de incomunicabilidade, impenhorabilidade, inalienabilidade e reversão;
 6. **ITCMD** sobre a doação das quotas — em geral sobre valor patrimonial, frequentemente inferior ao valor de mercado dos imóveis (vantagem relevante);
 7. **Substância**: a holding precisa existir de fato (escrituração, conta bancária, contratos em seu nome, gestão real). Holding "de papel" é o que a fiscalização desmonta.
