@@ -206,6 +206,9 @@ def converter(md: str, doc: Document):
             for r in p.runs:
                 r.italic = True
         else:
+            # Linha iniciada por rótulo em negrito/itálico ("**Cliente:**", "*Risco:*") abre novo parágrafo.
+            if s.startswith("*"):
+                descarregar()
             paragrafo.append(s)
         i += 1
     descarregar()
